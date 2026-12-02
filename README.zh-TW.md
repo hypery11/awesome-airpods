@@ -55,6 +55,7 @@
 - **[linux-client-for-airpods-pro](https://github.com/ozankenangungor/linux-client-for-airpods-pro)** — 逆向 AirPods Pro 3 心率資料流（Linux）：BlueZ daemon，附 Rust／Python／C API 與桌面 App。
 - **[openulla](https://github.com/mstampfli/openulla)** — 逆向 AirPods Pro 2（USB-C）H2 晶片的 5 GHz 無損／低延遲連結（韌體內稱 ULLA）：記錄 AAP service 4 工作階段建立、耳機狀態機與 HCI／LMP 步驟，附可經 PSM `0x1001` 啟動工作階段的 Linux 探測工具；無線電音訊層尚未破解（MIT）。
 - **[MousePods](https://github.com/starman-tech/mousepods)** — 首個公開讓 AirPods 3 在 Linux 上取得頭追資料的專案：記錄 AirPods 3 不走 SensorDataWX、改用 Apple RemoteHID（經 AACP 的 HID，RTBuddy 通道 `0x800`）的協定格式，指出 L2CAP MTU 要設為 2582 運動感測器才會出現（最高約 210 Hz），並附免 root 的 BlueZ／uinput 頭控滑鼠，也支援 AirPods Pro 2（程式碼 Apache-2.0，研究發現 CC BY 4.0）。
+- **[n7airpods](https://github.com/danfragoso/n7airpods)** — 在 2012 年的第七代 iPod nano 上控制 AirPods：一個 [NanoApps](https://github.com/nfzerox/NanoApps) App 加上常駐模組，直接用 nano 自己的藍牙講 AAP，以 iOS 風格頁面顯示左右耳與充電盒電量、噪音控制（含自適應）與對話感知；不需要 iPhone；實驗性質，只在一台 nano 與一副 AirPods 上測試（MIT）。
 
 ---
 
@@ -90,6 +91,7 @@
 - **[Near](https://github.com/jlbjulio/Near)** — 輕量 Windows Companion（Rust）：左右耳機／充電盒電量、開蓋彈窗、取出耳機時自動重連、入耳偵測暫停／續播、系統匣飛出面板（MIT）。
 - **[AirpodsBattery-Monitor-For-Mac](https://github.com/mohamed-arradi/AirpodsBattery-Monitor-For-Mac)** — macOS 選單列電量／Widget。
 - **[pods-control](https://github.com/raulgg/pods-control)** — macOS 命令列工具（Homebrew），透過未公開的 CoreAudio 屬性讀取／切換 AirPods 與 Beats 聆聽模式（關閉、通透、自適應、降噪）及對話感知（MIT）。 ([Alfred workflow](https://github.com/laipz8200/alfred-airpods)，以此為基礎的 Alfred workflow)
+- **[Spatial Audio Intel](https://github.com/LeonardoNXT/spatial-audio-intel)** — macOS 安裝／狀態／移除腳本，透過 feature flag 覆寫，在 Intel Mac 與黑蘋果上開啟原生空間音訊與動態頭部追蹤（Apple 官方只列 Apple silicon）；目前只在一台 i9-12900K 黑蘋果搭配 AirPods Pro 3、macOS Tahoe 26.7.3 驗證過，其他硬體未測；安裝或移除後需重開機（MIT）。
 - **[kAirPods](https://github.com/can1357/kAirPods)** — 原生 KDE Plasma 6 整合（Rust L2CAP 後端＋面板小工具）：電量、降噪、入耳偵測、自動播放／暫停（GPL-3.0）。
 - **[LinuxPods](https://github.com/Explor3Universe/LinuxPods)** — KDE Plasma 6 plasmoid + C++ daemon。
 - **[airpods-plasmoid](https://github.com/MintOcha/airpods-plasmoid)** — Plasma 6 plasmoid：精確電量（含開蓋附近 BLE）、聆聽模式（含自適應）、柄控／設定同步、入耳偵測、對話感知，以及經 `libmysofa` 的虛擬空間音訊（MIT）。
