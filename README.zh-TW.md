@@ -119,6 +119,7 @@
 - **[airpods-posture](https://github.com/anilsrml/airpods-posture)** — Linux：經 AAP（BlueZ）讀取 AirPods 頭追資料，在 KDE Plasma 面板小工具顯示駝背提示（GPL-3.0）。
 - **[airtracker](https://github.com/crippler95/airtracker)** — macOS：把 AirPods 當低延遲頭追，輸出 OpenTrack UDP。
 - **[aap-head-tracker](https://github.com/FIocker/aap-head-tracker)** — Windows：經 MagicAAP 解碼 AAP 運動資料做頭追。
+- **[PodMotion](https://github.com/BourbonJin/PodMotion)** — Windows 11 x64：把 AirPods 當成約 50 Hz（可選 100 Hz）的 3-DoF 頭部追蹤器，同時保留正常立體聲播放；透過綁定微軟簽章 WinUSB 的獨立 USB 藍牙接收器，經 L2CAP PSM `0x1001` 解碼 `SensorDataWX`（Secure Boot 保持開啟、不用測試簽章驅動），並以二進位或 JSON UDP 在本機輸出歐拉角／四元數，可接 OpenTrack、DAW 或自己的程式；已在 AirPods Pro 3 與 AirPods 4 ANC 搭配一款 MediaTek 接收器驗證，其他接收器屬實驗性（MIT）。
 - **[pods-head-tracker](https://github.com/batubozkan/pods-head-tracker)** — 用 Raspberry Pi 或任何有 BlueZ 的 Linux 開啟 AirPods 頭追資料流，經 Wi-Fi UDP 或 USB 序列埠把 pitch／yaw 送進 OpenTrack，也可兼當 USB 音效卡把遊戲聲音轉送到 AirPods（GPL-3.0）。
 - **[auricle](https://github.com/freaktopus/auricle)** — Linux：零依賴的 Rust 用戶端，經 L2CAP PSM `0x1001` 開啟 AirPods 頭部運動通道並換算成 yaw／pitch 角度（約 23 Hz），可輸出 JSON-lines 串流、附即時儀表板的本機 HTTP API、`uinput` 頭控滑鼠，或用頭部操控的瀏覽器單車遊戲；目前只在 AirPods Pro 2 測過，屬實驗性質（MIT）。
 - **[Headitude](https://github.com/DanielRudrich/Headitude)** — macOS：把 AirPods 姿態以 OSC 轉發出去（MIT）。
@@ -131,6 +132,7 @@
 - **[ZANKYO](https://github.com/shilokuma-inc/zankyo-apple)** — iOS／iPadOS／macOS／visionOS：用 AirPods 頭部動作單手遊玩 BeatSaver 譜面的節奏遊戲。
 - **[SkateFit Motion Lab](https://github.com/banddude/skatefit-airpods-motion)** — iOS 實驗：把 AirPod 固定在滑板上、與 iPhone 一起記錄運動資料，用來偵測滑板招式／manual／落地，附網頁調參主控台（MIT）。
 - **[Silent Speech](https://github.com/Spiro-12/silent-speech)** — macOS + 瀏覽器：用 AirPods 動作感測器偵測無聲默念時的下顎動作，辨識七句訓練過的句子並讓 Mac 執行（傳訊息給聯絡人、調音量、播音樂、讀行事曆）；每位使用者自行訓練模型，附線上回放展示，目前只在一人身上測試過（MIT）。
+- **[EDITH](https://github.com/prabindersinghh/edith-airpods)** — iOS 26 裝置端 AI 語音助理，以 AirPods Pro 為核心：喊喚醒詞或三按耳柄即可說話，回答直接在耳中播放，並透過 AirPods 動作感測器讀取點頭或搖頭；任何會傳送、刪除或改動手機以外內容的動作（包括把任務輸入筆電終端機交給 CLI 程式碼代理）都要先點頭確認；需側載安裝，並需支援 Apple Intelligence 的 iPhone（Apache-2.0）。
 - **[FBT Pods](https://github.com/IROHAuwu/FBTPods)** — Windows：把 AirPods 綁在腿上，替 SteamVR／VRChat 做全身追蹤；透過獨立藍牙接收器讀取每顆耳機的動作感測器，算出臀部、膝蓋與腳的位置送給 SteamVR 當追蹤器（一副 AirPods＝一個追蹤器）；免安裝 exe，附配對與校正引導，介面支援英文／繁中／日文／韓文／西班牙文（Apache-2.0）。
 
 ---
