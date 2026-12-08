@@ -85,6 +85,7 @@
 - **[Earlo](https://github.com/kylianxdev/Earlo)**（原名 PodPilot）— Windows 10／11 系統匣 Companion（C#），支援 AirPods、Beats 與 Galaxy Buds：仿 iPhone 開蓋彈窗、左右耳個別電量、入耳偵測自動暫停、一鍵連線、柄部滑動音量提示；降噪模式與對話感知需搭配實驗性驅動（MIT）。
 - **[NEXRON AirPods Battery Widget](https://github.com/nexron-studios/NEXRON-airpods-battery-windows)** — Windows 10／11 置頂電量 Widget（Tauri + Vue），解密加密過的 BLE 電量廣播，顯示左右耳與充電盒的精確電量；需先從同一 Apple ID 的 Mac 鑰匙圈讀取一次 `MagicAccIRK`／`MagicAccEncKey` 金鑰；完全離線（GPL-3.0）。
 - **[WPods](https://github.com/FPNDev/wpods)** — Windows 11 Companion（C#），附開源驅動：開麥克風時仍維持立體聲播放（麥克風以「Headset (A2DP)」出現）、本機執行的降噪麥克風模式、含自適應的降噪控制、對話感知、個人化音量、助聽功能、Pro 3 心率、按壓設定、附近裝置彈窗；需開啟測試模式並關閉 Secure Boot（GPL-3.0）。
+- **[linpods](https://github.com/DriftDeV/linpods)** — WPods 的 Linux 移植版：電量、入耳偵測、含自適應的降噪控制，並把 AirPods 立體聲麥克風做成 PipeWire 音源、音樂同時維持 A2DP 立體聲，附本機降噪麥克風模式；早期 0.1 版，核心功能已在 AirPods Pro 2 測試（GPL-3.0）。
 - **[USB AirPods](https://github.com/ermanon/USB-AirPods)** — 硬體橋接：用 Raspberry Pi Pico 2 W 透過藍牙連 AirPods，在 Windows 上以 USB 音訊裝置出現，開麥克風時仍維持 48 kHz 立體聲播放（麥克風走獨立的 AACP／AAC-ELD 路徑），並附 Windows 系統匣 App 顯示左右耳與充電盒電量、切換 ANC；不使用電腦本身的藍牙、也不改 AirPods 韌體；實驗性質，已在 AirPods 4 ANC 測試（GPL-3.0）。
 - **[AirPods Control for Windows](https://github.com/leosieltief-sudo/AirPodsControlTool)** — Windows 10/11 系統匣 App（.NET、WPF）：電量，以及降噪／通透／自適應／關閉與按住耳機柄的設定；透過 Windows 內建的 WSL2 與 AirPods 溝通而非未簽署驅動，不需測試模式、不用改 Secure Boot；初期版本，只在一台電腦搭配 AirPods Pro 3 測試（MIT）。
 - **[PodPanel](https://github.com/fcs61/PodPanel)** — Windows 系統匣面板：左右耳與充電盒電量和配戴狀態、聆聽模式、降低音訊延遲（150 → 90／60 ms）方便玩遊戲、開麥克風時維持立體聲、摘下耳機自動暫停、同步音量條（GPL-3.0）。
