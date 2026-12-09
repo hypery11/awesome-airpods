@@ -75,6 +75,7 @@
 - **[CodecInjector](https://github.com/wxxsfxyzm/CodecInjector)** — 小米 HyperOS 4（Android 17、arm64）的 LSPosed 模組：把 Apple AAC-ELD（以及 Galaxy Buds 的 Samsung SSC）以軟體編碼器注入系統藍牙堆疊，經手機的 Dolby Spatializer 渲染空間音訊，並透過 HyperOS 既有的 AACP 通道訂閱 AirPods 動態資料驅動頭部追蹤；以 AirPods Pro 3 實測（GPL-3.0）。
 - **[PodTide](https://github.com/Stormlyd/PodTide)** — 以 CAPod 為基礎、參考 LibrePods 協定的 Android Companion（GPL-3.0）：電量與開蓋彈窗、聆聽模式、自動連線，以及 AirPods Pro 3 心率讀取與本機歷史曲線；FOSS 版免 root，初期於 ColorOS 實測。
 - **[Podlink](https://github.com/nikosszzz/podlink)** — 直接透過藍牙 L2CAP／AACP 控制 AirPods 的 Android Companion，採 Material 3 Expressive 介面：即時左右耳與充電盒電量、Pixel 風格通知與 Android 17 即時動態晶片、在 App／快速設定方塊／小工具切換降噪（含自適應強度）、自訂按壓動作、摘下自動暫停（GPL-3.0）。
+- **[Apods](https://github.com/miztaadam/apods)** — 獨立撰寫（clean-room）、免 root 的 AirPods Pro 3 Android Companion，直接使用 iPhone 的藍牙協定：噪音控制模式、入耳偵測、左右耳與充電盒電量、耳柄控制、3 段 EQ 與耳機調節，並針對 ColorOS 與 One UI 積極清除背景程序做了強化；需 Android 15 以上，提供 APK 發行版（MIT）。
 
 ### 桌面（Windows／Linux／macOS）
 
