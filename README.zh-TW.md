@@ -94,7 +94,7 @@
 - **[Hop](https://github.com/Ryannen/hop-audio)** — Windows 11 單一執行檔，讓 AirPods 在 PC 與 iPhone／iPad 之間自動切換：碰 PC 就連到 PC，拿起或解鎖 iPhone／iPad 時 PC 就放手（通話中不切），靠被動監聽這些裝置透過藍牙廣播的螢幕開啟／使用中狀態；不需驅動、手機不用裝 App；拿下一耳時聲音也會轉到 PC（GPL-3.0）。
 - **[AirpodsBattery-Monitor-For-Mac](https://github.com/mohamed-arradi/AirpodsBattery-Monitor-For-Mac)** — macOS 選單列電量／Widget。
 - **[pods-control](https://github.com/raulgg/pods-control)** — macOS 命令列工具（Homebrew），透過未公開的 CoreAudio 屬性讀取／切換 AirPods 與 Beats 聆聽模式（關閉、通透、自適應、降噪）及對話感知（MIT）。 ([Alfred workflow](https://github.com/laipz8200/alfred-airpods)，以此為基礎的 Alfred workflow)
-- **[btfo](https://github.com/damsleth/btfo)** — macOS 單檔 C CLI：透過私有 CoreAudio \`'btfo'\` 開關，把 AirPods（或任何回報支援 Stereo HFP 的耳機）固定在 48 kHz Stereo HFP，讓 App 開耳機麥克風時音樂不會掉成單聲道通話音質；\`status\` 會顯示 Stereo HFP 旗標、profile 與取樣率（MIT）。
+- **[btfo](https://github.com/damsleth/btfo)** — macOS 單檔 C CLI：透過私有 CoreAudio `'btfo'` 開關，把 AirPods（或任何回報支援 Stereo HFP 的耳機）固定在 48 kHz Stereo HFP，讓 App 開耳機麥克風時音樂不會掉成單聲道通話音質；`status` 會顯示 Stereo HFP 旗標、profile 與取樣率（MIT）。
 - **[Spatial Audio Intel](https://github.com/LeonardoNXT/spatial-audio-intel)** — macOS 安裝／狀態／移除腳本，透過 feature flag 覆寫，在 Intel Mac 與黑蘋果上開啟原生空間音訊與動態頭部追蹤（Apple 官方只列 Apple silicon）；目前只在一台 i9-12900K 黑蘋果搭配 AirPods Pro 3、macOS Tahoe 26.7.3 驗證過，其他硬體未測；安裝或移除後需重開機（MIT）。
 - **[kAirPods](https://github.com/can1357/kAirPods)** — 原生 KDE Plasma 6 整合（Rust L2CAP 後端＋面板小工具）：電量、降噪、入耳偵測、自動播放／暫停（GPL-3.0）。
 - **[LinuxPods](https://github.com/Explor3Universe/LinuxPods)** — KDE Plasma 6 plasmoid + C++ daemon。
