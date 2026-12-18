@@ -45,7 +45,7 @@
 
 實作或文件化 Apple Accessory Protocol（AAP）、Magic Pairing 及相關藍牙協定的專案。
 
-- **[LibrePods](https://github.com/librepods-org/librepods)** — 完整實作 AAP，在 Android／Linux 解鎖降噪、入耳偵測、電量、手勢、對話感知等。 ([alt mirror](https://github.com/kavishdevar/librepods); [AAP Definitions](https://github.com/kavishdevar/librepods/blob/main/AAP%20Definitions.md))
+- **[LibrePods](https://github.com/librepods-org/librepods)** — 完整實作 AAP，在 Android／Linux 解鎖降噪、入耳偵測、電量、手勢、對話感知等。 ([AAP Definitions](https://github.com/librepods-org/librepods/blob/main/docs/AAP%20Definitions.md))
 - **[AAP-Protocol-Defintion](https://github.com/tyalie/AAP-Protocol-Defintion)** — AAP／Magic Pairing 封包與 L2CAP PSM `0x1001` 研究筆記。
 - **[apple-wireshark](https://github.com/pabloaul/apple-wireshark)** — 多種 Apple 專有藍牙協定的 Wireshark dissector。
 - **[librepods-rs](https://github.com/brianpht/librepods-rs)** — 精簡的 Pure Rust AAP 實作（Linux）。
@@ -120,6 +120,7 @@
 - **[whoisbadai](https://github.com/pavloshargan/whoisbadai)** — Kinapod 作者開源實驗：用左手 AirPod 當「數位鞭」IMU 控制器。
 - **[HeadphoneMotion](https://github.com/kulich-ua/HeadphoneMotion)** — 示範 Apple `CMHeadphoneMotionManager` 耳機運動資料。
 - **[AirPodsPro-Motion-Sampler](https://github.com/tukuyo/AirPodsPro-Motion-Sampler)** — 經典 iOS 範例：即時運動讀值、頭部驅動方塊／列表捲動、以 `CMHeadphoneMotionManager` 匯出 CSV（MIT）。
+- **[airpods-native](https://github.com/kimmi0815/airpods-native)** — macOS 14+ Swift SDK 與 `pod-probe` CLI，透過未公開藍牙介面擷取原始六軸 IMU 數據（最高 400 Hz 加速度計／50 Hz 陀螺儀），支援裝置時脈對齊、掉包檢查、CSV 匯出與離線合成測試資料；實驗性質，於 AirPods Pro 3 實測（MIT）。
 - **[AirPosture](https://github.com/allenv0/AirPosture)** — iOS（已開源）：用 AirPods 頭部運動做即時姿勢教練（MIT）。
 - **[airpods-posture](https://github.com/anilsrml/airpods-posture)** — Linux：經 AAP（BlueZ）讀取 AirPods 頭追資料，在 KDE Plasma 面板小工具顯示駝背提示（GPL-3.0）。
 - **[airtracker](https://github.com/crippler95/airtracker)** — macOS：把 AirPods 當低延遲頭追，輸出 OpenTrack UDP。

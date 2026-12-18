@@ -45,7 +45,7 @@ The projects people actually share. Everything below is the map around them, not
 
 Projects that document or implement Apple Accessory Protocol (AAP), Magic Pairing, and related Bluetooth stacks.
 
-- **[LibrePods](https://github.com/librepods-org/librepods)** — Full AAP implementation unlocking ANC, in-ear detection, battery, gestures, Conversation Awareness, and more on Android / Linux. ([alt mirror](https://github.com/kavishdevar/librepods); [AAP Definitions](https://github.com/kavishdevar/librepods/blob/main/AAP%20Definitions.md))
+- **[LibrePods](https://github.com/librepods-org/librepods)** — Full AAP implementation unlocking ANC, in-ear detection, battery, gestures, Conversation Awareness, and more on Android / Linux. ([AAP Definitions](https://github.com/librepods-org/librepods/blob/main/docs/AAP%20Definitions.md))
 - **[AAP-Protocol-Defintion](https://github.com/tyalie/AAP-Protocol-Defintion)** — Research notes on AAP / Magic Pairing packets and L2CAP PSM `0x1001`.
 - **[apple-wireshark](https://github.com/pabloaul/apple-wireshark)** — Wireshark dissectors for various proprietary Apple Bluetooth protocols.
 - **[librepods-rs](https://github.com/brianpht/librepods-rs)** — Minimal pure-Rust AAP implementation for Linux.
@@ -120,6 +120,7 @@ Using AirPods IMU / head-tracking data for sports, VR, and controllers — the K
 - **[whoisbadai](https://github.com/pavloshargan/whoisbadai)** — Open experiment by Kinapod’s author: use a left AirPod as a “digital whip” IMU controller.
 - **[HeadphoneMotion](https://github.com/kulich-ua/HeadphoneMotion)** — Demo of Apple’s `CMHeadphoneMotionManager` headphone motion data.
 - **[AirPodsPro-Motion-Sampler](https://github.com/tukuyo/AirPodsPro-Motion-Sampler)** — Classic iOS sample: live motion readout, head-driven cube / table scroll, CSV export via `CMHeadphoneMotionManager` (MIT).
+- **[airpods-native](https://github.com/kimmi0815/airpods-native)** — macOS 14+ Swift SDK and `pod-probe` CLI for raw six-axis IMU capture (up to 400 Hz accelerometer / 50 Hz gyroscope) over undocumented Bluetooth interfaces, with device-clock alignment, delivery-gap checks, CSV export, and offline synthetic test data; experimental, tested on AirPods Pro 3 (MIT).
 - **[AirPosture](https://github.com/allenv0/AirPosture)** — iOS (open-sourced): turns AirPods head motion into a real-time posture coach (MIT).
 - **[airpods-posture](https://github.com/anilsrml/airpods-posture)** — Linux: reads the AirPods head-tracking stream over AAP (BlueZ) and shows a slouch indicator in a KDE Plasma panel widget (GPL-3.0).
 - **[airtracker](https://github.com/crippler95/airtracker)** — macOS: AirPods as low-latency head tracker, OpenTrack UDP out.
