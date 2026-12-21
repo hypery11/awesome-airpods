@@ -140,6 +140,7 @@
 - **[Silent Speech](https://github.com/Spiro-12/silent-speech)** — macOS + 瀏覽器：用 AirPods 動作感測器偵測無聲默念時的下顎動作，辨識七句訓練過的句子並讓 Mac 執行（傳訊息給聯絡人、調音量、播音樂、讀行事曆）；每位使用者自行訓練模型，附線上回放展示，目前只在一人身上測試過（MIT）。
 - **[EDITH](https://github.com/prabindersinghh/edith-airpods)** — iOS 26 裝置端 AI 語音助理，以 AirPods Pro 為核心：喊喚醒詞或三按耳柄即可說話，回答直接在耳中播放，並透過 AirPods 動作感測器讀取點頭或搖頭；任何會傳送、刪除或改動手機以外內容的動作（包括把任務輸入筆電終端機交給 CLI 程式碼代理）都要先點頭確認；需側載安裝，並需支援 Apple Intelligence 的 iPhone（Apache-2.0）。
 - **[FBT Pods](https://github.com/IROHAuwu/FBTPods)** — Windows：把 AirPods 綁在腿上，替 SteamVR／VRChat 做全身追蹤；透過獨立藍牙接收器讀取每顆耳機的動作感測器，算出臀部、膝蓋與腳的位置送給 SteamVR 當追蹤器（一副 AirPods＝一個追蹤器）；免安裝 exe，附配對與校正引導，介面支援英文／繁中／日文／韓文／西班牙文（Apache-2.0）。
+- **[Animate the Inanimate](https://github.com/arisaanto/animate-the-inanimate)** — iOS + macOS 研究原型：把可對話的語音角色錨定在房間裡的實體物件上，利用別在腰間的 iPhone（ARKit）追蹤位置、搭配 AirPods 頭部追蹤空間音訊（`CMHeadphoneMotionManager`），讓每個角色的聲音從物件所在方向傳來；附離線測試、Blender 回放工具與網頁回放展示（MIT）。
 
 ---
 
