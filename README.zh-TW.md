@@ -93,6 +93,7 @@
 - **[Near](https://github.com/jlbjulio/Near)** — 輕量 Windows Companion（Rust）：左右耳機／充電盒電量、開蓋彈窗、取出耳機時自動重連、入耳偵測暫停／續播、系統匣飛出面板（MIT）。
 - **[Hop](https://github.com/Ryannen/hop-audio)** — Windows 11 單一執行檔，讓 AirPods 在 PC 與 iPhone／iPad 之間自動切換：碰 PC 就連到 PC，拿起或解鎖 iPhone／iPad 時 PC 就放手（通話中不切），靠被動監聽這些裝置透過藍牙廣播的螢幕開啟／使用中狀態；不需驅動、手機不用裝 App；拿下一耳時聲音也會轉到 PC（GPL-3.0）。
 - **[AirPods Native for Windows](https://github.com/Gumko/airpods-native-win)** — 純 Rust 原生 Windows 11 Companion（Win32／Direct2D／WASAPI／WinRT）：停駐式工作列小工具、Acrylic 飛出面板、仿 iPhone 開蓋彈窗，透過微軟簽署的 `usbip-win2` 實現雙向 Apple H2 AAP（`0x1001`）控制（可維持 Secure Boot 開啟、無需測試模式），另附 AAC-ELD 高音質麥克風與 100 Hz 頭部追蹤（MIT）。
+- **[SyncPods](https://github.com/AristarhUcolov/SyncPods)** — 以單一 Go 程式碼庫支援 Windows、Linux 與 Android：開蓋彈窗、單耳／充電盒電量與歷史紀錄、入耳偵測暫停／續播、降噪控制與 AirPods 設定，Linux 另有實驗性的助聽器與自訂通透模式；Windows 上的降噪控制與設定需安裝自帶驅動，取得簽章前只能在測試模式下運作（GPL-3.0）。
 - **[AirpodsBattery-Monitor-For-Mac](https://github.com/mohamed-arradi/AirpodsBattery-Monitor-For-Mac)** — macOS 選單列電量／Widget。
 - **[pods-control](https://github.com/raulgg/pods-control)** — macOS 命令列工具（Homebrew），透過未公開的 CoreAudio 屬性讀取／切換 AirPods 與 Beats 聆聽模式（關閉、通透、自適應、降噪）及對話感知（MIT）。 ([Alfred workflow](https://github.com/laipz8200/alfred-airpods)，以此為基礎的 Alfred workflow)
 - **[btfo](https://github.com/damsleth/btfo)** — macOS 單檔 C CLI：透過私有 CoreAudio `'btfo'` 開關，把 AirPods（或任何回報支援 Stereo HFP 的耳機）固定在 48 kHz Stereo HFP，讓 App 開耳機麥克風時音樂不會掉成單聲道通話音質；`status` 會顯示 Stereo HFP 旗標、profile 與取樣率（MIT）。
@@ -123,6 +124,7 @@
 - **[AirPodsPro-Motion-Sampler](https://github.com/tukuyo/AirPodsPro-Motion-Sampler)** — 經典 iOS 範例：即時運動讀值、頭部驅動方塊／列表捲動、以 `CMHeadphoneMotionManager` 匯出 CSV（MIT）。
 - **[airpods-native](https://github.com/kimmi0815/airpods-native)** — macOS 14+ Swift SDK 與 `pod-probe` CLI，透過未公開藍牙介面擷取原始六軸 IMU 數據（最高 400 Hz 加速度計／50 Hz 陀螺儀），支援裝置時脈對齊、掉包檢查、CSV 匯出與離線合成測試資料；實驗性質，於 AirPods Pro 3 實測（MIT）。
 - **[AirPosture](https://github.com/allenv0/AirPosture)** — iOS（已開源）：用 AirPods 頭部運動做即時姿勢教練（MIT）。
+- **[HeadsUp](https://github.com/Cagridgnn/HeadsUp)** — macOS 選單列駝背提醒，使用 AirPods 頭部追蹤：先校正坐正時的角度，頭部低於該角度持續 20 秒就發出通知，並統計每小時／每日駝背分鐘數；已簽署並通過 Apple 公證，介面支援英文／土耳其文（MIT）。
 - **[airpods-posture](https://github.com/anilsrml/airpods-posture)** — Linux：經 AAP（BlueZ）讀取 AirPods 頭追資料，在 KDE Plasma 面板小工具顯示駝背提示（GPL-3.0）。
 - **[airtracker](https://github.com/crippler95/airtracker)** — macOS：把 AirPods 當低延遲頭追，輸出 OpenTrack UDP。
 - **[aap-head-tracker](https://github.com/FIocker/aap-head-tracker)** — Windows：經 MagicAAP 解碼 AAP 運動資料做頭追。
