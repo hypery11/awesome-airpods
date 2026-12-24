@@ -76,6 +76,7 @@
 - **[PodTide](https://github.com/Stormlyd/PodTide)** — 以 CAPod 為基礎、參考 LibrePods 協定的 Android Companion（GPL-3.0）：電量與開蓋彈窗、聆聽模式、自動連線，以及 AirPods Pro 3 心率讀取與本機歷史曲線；FOSS 版免 root，初期於 ColorOS 實測。
 - **[Podlink](https://github.com/nikosszzz/podlink)** — 直接透過藍牙 L2CAP／AACP 控制 AirPods 的 Android Companion，採 Material 3 Expressive 介面：即時左右耳與充電盒電量、Pixel 風格通知與 Android 17 即時動態晶片、在 App／快速設定方塊／小工具切換降噪（含自適應強度）、自訂按壓動作、摘下自動暫停（GPL-3.0）。
 - **[Apods](https://github.com/miztaadam/apods)** — 獨立撰寫（clean-room）、免 root 的 AirPods Pro 3 Android Companion，直接使用 iPhone 的藍牙協定：噪音控制模式、入耳偵測、左右耳與充電盒電量、耳柄控制、3 段 EQ 與耳機調節，並針對 ColorOS 與 One UI 積極清除背景程序做了強化；需 Android 15 以上，提供 APK 發行版（MIT）。
+- **[AirPords](https://github.com/yinvoke/airpords)** — 免 root 的 Android Companion，以自行實作的 AAP 用戶端走 L2CAP（`0x1001`），提供中英文介面：通知列顯示電量與降噪模式、桌面小工具、連線彈窗、等化器（opcode `0x63` 由該專案自行解析）、通話手勢設定、播放聲音尋找耳機、韌體組建編號解碼；完整控制需 Android 17，目前僅以小米 14（HyperOS 4）搭配 AirPods 5 實測（GPL-3.0，附署名條款）。
 
 ### 桌面（Windows／Linux／macOS）
 
@@ -93,11 +94,13 @@
 - **[Near](https://github.com/jlbjulio/Near)** — 輕量 Windows Companion（Rust）：左右耳機／充電盒電量、開蓋彈窗、取出耳機時自動重連、入耳偵測暫停／續播、系統匣飛出面板（MIT）。
 - **[Hop](https://github.com/Ryannen/hop-audio)** — Windows 11 單一執行檔，讓 AirPods 在 PC 與 iPhone／iPad 之間自動切換：碰 PC 就連到 PC，拿起或解鎖 iPhone／iPad 時 PC 就放手（通話中不切），靠被動監聽這些裝置透過藍牙廣播的螢幕開啟／使用中狀態；不需驅動、手機不用裝 App；拿下一耳時聲音也會轉到 PC（GPL-3.0）。
 - **[AirPods Native for Windows](https://github.com/Gumko/airpods-native-win)** — 純 Rust 原生 Windows 11 Companion（Win32／Direct2D／WASAPI／WinRT）：停駐式工作列小工具、Acrylic 飛出面板、仿 iPhone 開蓋彈窗，透過微軟簽署的 `usbip-win2` 實現雙向 Apple H2 AAP（`0x1001`）控制（可維持 Secure Boot 開啟、無需測試模式），另附 AAC-ELD 高音質麥克風與 100 Hz 頭部追蹤（MIT）。
+- **[PodPC](https://github.com/jallkay/PodPC)**（原名 AirPodsBar）— Windows 11 系統匣 App（C#），讓 AirPods 在 iPhone 與 PC 之間自動切換，並有開蓋電量彈窗與入耳偵測暫停；選用的代理程式部分移植自 AirPods Native for Windows，採用已簽署的 `usbip-win2` 驅動（無需測試模式），可再加上降噪控制、1% 電量與 iPhone 的「Moved to Mac」橫幅；以 AirPods Pro 3 搭配 Intel AX210 測試，經代理程式通話僅略為測試，安裝檔未簽署、會被部分防毒軟體標記（MIT）。
 - **[SyncPods](https://github.com/AristarhUcolov/SyncPods)** — 以單一 Go 程式碼庫支援 Windows、Linux 與 Android：開蓋彈窗、單耳／充電盒電量與歷史紀錄、入耳偵測暫停／續播、降噪控制與 AirPods 設定，Linux 另有實驗性的助聽器與自訂通透模式；Windows 上的降噪控制與設定需安裝自帶驅動，取得簽章前只能在測試模式下運作（GPL-3.0）。
 - **[AirpodsBattery-Monitor-For-Mac](https://github.com/mohamed-arradi/AirpodsBattery-Monitor-For-Mac)** — macOS 選單列電量／Widget。
 - **[pods-control](https://github.com/raulgg/pods-control)** — macOS 命令列工具（Homebrew），透過未公開的 CoreAudio 屬性讀取／切換 AirPods 與 Beats 聆聽模式（關閉、通透、自適應、降噪）及對話感知（MIT）。 ([Alfred workflow](https://github.com/laipz8200/alfred-airpods)，以此為基礎的 Alfred workflow)
 - **[btfo](https://github.com/damsleth/btfo)** — macOS 單檔 C CLI：透過私有 CoreAudio `'btfo'` 開關，把 AirPods（或任何回報支援 Stereo HFP 的耳機）固定在 48 kHz Stereo HFP，讓 App 開耳機麥克風時音樂不會掉成單聲道通話音質；`status` 會顯示 Stereo HFP 旗標、profile 與取樣率（MIT）。
 - **[Spatial Audio Intel](https://github.com/LeonardoNXT/spatial-audio-intel)** — macOS 安裝／狀態／移除腳本，透過 feature flag 覆寫，在 Intel Mac 與黑蘋果上開啟原生空間音訊與動態頭部追蹤（Apple 官方只列 Apple silicon）；目前只在一台 i9-12900K 黑蘋果搭配 AirPods Pro 3、macOS Tahoe 26.7.3 驗證過，其他硬體未測；安裝或移除後需重開機（MIT）。
+- **[Spatial Relay](https://github.com/shevlfs/spatial-relay)** — macOS 14.2 以上的選單列 App（Apple 晶片）：以 Core Audio process tap 擷取 Spotify 桌面版的立體聲輸出，再經支援「空間化立體聲」的 Apple 播放 API 播出，讓 AirPods 可對其使用空間音訊的「固定」／「頭部追蹤」選項；僅 ad-hoc 簽署、未經公證（MIT）。
 - **[kAirPods](https://github.com/can1357/kAirPods)** — 原生 KDE Plasma 6 整合（Rust L2CAP 後端＋面板小工具）：電量、降噪、入耳偵測、自動播放／暫停（GPL-3.0）。
 - **[LinuxPods](https://github.com/Explor3Universe/LinuxPods)** — KDE Plasma 6 plasmoid + C++ daemon。
 - **[airpods-plasmoid](https://github.com/MintOcha/airpods-plasmoid)** — Plasma 6 plasmoid：精確電量（含開蓋附近 BLE）、聆聽模式（含自適應）、柄控／設定同步、入耳偵測、對話感知，以及經 `libmysofa` 的虛擬空間音訊（MIT）。
@@ -105,6 +108,7 @@
 - **[Cymba](https://github.com/mstroecker/Cymba)** — 原生 GNOME／libadwaita App（原名 LinuxPods (GNOME)）：經 BLE 讀電量（透過 AAP 取得廣播金鑰後可精確到 1%）、降噪模式、多組耳機切換、電量顯示於 GNOME 設定；仍在早期（GPL-3.0）。
 - **[GnomePods](https://github.com/michaelcaxias/gnomepods)** — GNOME Shell 頂列擴充，作為 [LinuxPods](https://github.com/Explor3Universe/LinuxPods) `linuxpods-daemon` 的前端：左右耳機／充電盒電量、降噪模式、對話感知、單耳降噪；daemon 的 D-Bus 或 AirPods 資料中斷時會自動重啟（GPL-3.0）。
 - **[omarchy-pods](https://github.com/thisisgm/omarchy-pods)** — Omarchy 面板：左右耳機／充電盒電量、聆聽模式、自適應強度、對話感知、單耳降噪、入耳偵測（MIT）。
+- **[autopods](https://github.com/voltcrash/autopods)** — Linux 上 Noctalia 桌面 shell 的 AirPods 外掛，未使用 LibrePods 程式碼：電量、聆聽模式、耳柄控制、以其他麥克風錄音時維持立體聲、Pro 3 心率，以及與 iPhone 互相切換（要同時連著兩者需改一項 BlueZ 設定）；以 AirPods Pro 3 在 Fedora Asahi 上測試（MIT）。
 - **[podctl](https://github.com/Rockykln/podctl)** — Linux 命令列工具＋daemon，從零實作 AAP（L2CAP PSM `0x1001`）：電量、聆聽模式、對話感知、入耳偵測自動暫停／續播，另附可選系統匣與開蓋彈窗（Apache-2.0）。
 - **[MyPods](https://github.com/HanreichC/MyPods)** — 以 MagicPods 程式碼為基礎的 Qt 6／C++ Linux（及 Windows）Companion：Mac 風格開蓋彈窗、解密 BLE 廣播並透過 AAP 讀取 1% 精度電量（同步給 BlueZ／UPower）、降噪模式、對話感知、摘下暫停、iPhone 與電腦自動接手切換；已在 AirPods Max 實測，Pro 3 支援尚未驗證，程式碼大量由 AI 協助撰寫（GPL-3.0）。
 - **[airpods-transparency-linux](https://github.com/Taardisaa/airpods-transparency-linux)** — Linux 控制中心（Python、Qt），附系統匣與 JSON CLI，透過 AACP 通訊：電量、聆聽模式，以及自訂通透模式調整（增益、音調、環境降噪、對話增強、自己聲音音量），可左右耳分別調整、存成預設並自動備份原值；已在 Ubuntu 22.04 + AirPods Pro 3 實測，仍屬早期階段（GPL-3.0）。
