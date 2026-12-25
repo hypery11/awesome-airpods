@@ -111,6 +111,7 @@
 - **[autopods](https://github.com/voltcrash/autopods)** — Linux 上 Noctalia 桌面 shell 的 AirPods 外掛，未使用 LibrePods 程式碼：電量、聆聽模式、耳柄控制、以其他麥克風錄音時維持立體聲、Pro 3 心率，以及與 iPhone 互相切換（要同時連著兩者需改一項 BlueZ 設定）；以 AirPods Pro 3 在 Fedora Asahi 上測試（MIT）。
 - **[podctl](https://github.com/Rockykln/podctl)** — Linux 命令列工具＋daemon，從零實作 AAP（L2CAP PSM `0x1001`）：電量、聆聽模式、對話感知、入耳偵測自動暫停／續播，另附可選系統匣與開蓋彈窗（Apache-2.0）。
 - **[MyPods](https://github.com/HanreichC/MyPods)** — 以 MagicPods 程式碼為基礎的 Qt 6／C++ Linux（及 Windows）Companion：Mac 風格開蓋彈窗、解密 BLE 廣播並透過 AAP 讀取 1% 精度電量（同步給 BlueZ／UPower）、降噪模式、對話感知、摘下暫停、iPhone 與電腦自動接手切換；已在 AirPods Max 實測，Pro 3 支援尚未驗證，程式碼大量由 AI 協助撰寫（GPL-3.0）。
+- **[PodStudio](https://github.com/aleixbertranandreu/podstudio)** — 支援 AirPods 與 Beats 的 Linux 系統匣 App（Rust + Tauri）：左右耳機／充電盒電量、降噪模式、入耳偵測、等化器、使用麥克風時仍維持立體聲播放（H2 機型）、可輸出到 OpenTrack 的頭部追蹤，以及支援 Waybar JSON 的 CLI；Windows 版為 Beta，不含降噪控制。目前只在 AirPods Pro 3 上開發與測試（MIT）。
 - **[airpods-transparency-linux](https://github.com/Taardisaa/airpods-transparency-linux)** — Linux 控制中心（Python、Qt），附系統匣與 JSON CLI，透過 AACP 通訊：電量、聆聽模式，以及自訂通透模式調整（增益、音調、環境降噪、對話增強、自己聲音音量），可左右耳分別調整、存成預設並自動備份原值；已在 Ubuntu 22.04 + AirPods Pro 3 實測，仍屬早期階段（GPL-3.0）。
 - **[AirPods Linux Switch](https://github.com/IsaacLovisi/airpods-linux-switch)**（前身 Troca AirPods）— 讓 AirPods 在 iPhone 與 Linux PC 之間雙向自動切換：在任一 MPRIS 播放器按播放就由 PC 接手，iPhone 開始播放時 PC 會暫停並放手；Linux 沒有 iCloud 切換，改由 Python BlueZ／PipeWire 常駐程式與小型 iOS App 透過 Tailscale 溝通（MIT）。
 - **[airpods-tui](https://github.com/annoyedmilk/airpods-tui)** — 亦列於協定章節；Linux TUI＋Waybar。
@@ -133,6 +134,7 @@
 - **[airtracker](https://github.com/crippler95/airtracker)** — macOS：把 AirPods 當低延遲頭追，輸出 OpenTrack UDP。
 - **[aap-head-tracker](https://github.com/FIocker/aap-head-tracker)** — Windows：經 MagicAAP 解碼 AAP 運動資料做頭追。
 - **[PodMotion](https://github.com/BourbonJin/PodMotion)** — Windows 11 x64：把 AirPods 當成約 50 Hz（可選 100 Hz）的 3-DoF 頭部追蹤器，同時保留正常立體聲播放；透過綁定微軟簽章 WinUSB 的獨立 USB 藍牙接收器，經 L2CAP PSM `0x1001` 解碼 `SensorDataWX`（Secure Boot 保持開啟、不用測試簽章驅動），並以二進位或 JSON UDP 在本機輸出歐拉角／四元數，可接 OpenTrack、DAW 或自己的程式；已在 AirPods Pro 3 與 AirPods 4 ANC 搭配一款 MediaTek 接收器驗證，其他接收器屬實驗性（MIT）。
+- **[HeadPilot](https://github.com/sfevfs/HeadPilot)** — Windows x64 免手滑鼠工具（中文說明文件）：以網路攝影機估計注視點、用 AirPods 頭部姿態移動游標，或兩者並用；AirPods 模式需先執行 [PodMotion](https://github.com/BourbonJin/PodMotion) 後端（Apache-2.0）。
 - **[pods-head-tracker](https://github.com/batubozkan/pods-head-tracker)** — 用 Raspberry Pi 或任何有 BlueZ 的 Linux 開啟 AirPods 頭追資料流，經 Wi-Fi UDP 或 USB 序列埠把 pitch／yaw 送進 OpenTrack，也可兼當 USB 音效卡把遊戲聲音轉送到 AirPods（GPL-3.0）。
 - **[auricle](https://github.com/freaktopus/auricle)** — Linux：零依賴的 Rust 用戶端，經 L2CAP PSM `0x1001` 開啟 AirPods 頭部運動通道並換算成 yaw／pitch 角度（約 23 Hz），可輸出 JSON-lines 串流、附即時儀表板的本機 HTTP API、`uinput` 頭控滑鼠，或用頭部操控的瀏覽器單車遊戲；目前只在 AirPods Pro 2 測過，屬實驗性質（MIT）。
 - **[Headitude](https://github.com/DanielRudrich/Headitude)** — macOS：把 AirPods 姿態以 OSC 轉發出去（MIT）。
