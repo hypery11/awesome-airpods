@@ -113,6 +113,7 @@
 - **[MyPods](https://github.com/HanreichC/MyPods)** — 以 MagicPods 程式碼為基礎的 Qt 6／C++ Linux（及 Windows）Companion：Mac 風格開蓋彈窗、解密 BLE 廣播並透過 AAP 讀取 1% 精度電量（同步給 BlueZ／UPower）、降噪模式、對話感知、摘下暫停、iPhone 與電腦自動接手切換；已在 AirPods Max 實測，Pro 3 支援尚未驗證，程式碼大量由 AI 協助撰寫（GPL-3.0）。
 - **[PodStudio](https://github.com/aleixbertranandreu/podstudio)** — 支援 AirPods 與 Beats 的 Linux 系統匣 App（Rust + Tauri）：左右耳機／充電盒電量、降噪模式、入耳偵測、等化器、使用麥克風時不會降為通話音質（H2 機型）、可輸出到 OpenTrack 的頭部追蹤，以及支援 Waybar JSON 的 CLI；Windows 版為 Beta，不含降噪控制。目前只在 AirPods Pro 3 上開發與測試（MIT）。
 - **[airpods-transparency-linux](https://github.com/Taardisaa/airpods-transparency-linux)** — Linux 控制中心（Python、Qt），附系統匣與 JSON CLI，透過 AACP 通訊：電量、聆聽模式，以及自訂通透模式調整（增益、音調、環境降噪、對話增強、自己聲音音量），可左右耳分別調整、存成預設並自動備份原值；已在 Ubuntu 22.04 + AirPods Pro 3 實測，仍屬早期階段（GPL-3.0）。
+- **[Aerotyne](https://github.com/azab0b/aerotyne)** — 由 LibrePods 改寫的 Linux AirPods App：每副耳機一張卡片，可手動或自動連線、預設使用 AAC、充電保護避免沒電的 AirPods Max 反覆斷線重連、Pro 3 心率（視窗、終端機或工作列顯示，從不記錄）、遊戲模式要求較小緩衝（AirPods Max 約 150 → 60 ms）、聆聽模式、電量與摘下自動暫停（GPL-3.0）。
 - **[AirPods Linux Switch](https://github.com/IsaacLovisi/airpods-linux-switch)**（前身 Troca AirPods）— 讓 AirPods 在 iPhone 與 Linux PC 之間雙向自動切換：在任一 MPRIS 播放器按播放就由 PC 接手，iPhone 開始播放時 PC 會暫停並放手；Linux 沒有 iCloud 切換，改由 Python BlueZ／PipeWire 常駐程式與小型 iOS App 透過 Tailscale 溝通（MIT）。
 - **[airpods-tui](https://github.com/annoyedmilk/airpods-tui)** — 亦列於協定章節；Linux TUI＋Waybar。
 - **[airpods-helper](https://github.com/superninjv/airpods-helper)** — 亦列於協定章節；含 GTK4 UI。
@@ -155,6 +156,7 @@
 - **[Animate the Inanimate](https://github.com/arisaanto/animate-the-inanimate)** — iOS + macOS 研究原型：把可對話的語音角色錨定在房間裡的實體物件上，利用別在腰間的 iPhone（ARKit）追蹤位置、搭配 AirPods 頭部追蹤空間音訊（`CMHeadphoneMotionManager`），讓每個角色的聲音從物件所在方向傳來；附離線測試、Blender 回放工具與網頁回放展示（MIT）。
 - **[LookAway](https://github.com/caramelpony/LookAway)** — macOS 選單列 App，用 AirPods 動作感測器在你轉頭離開時遮住或調暗螢幕，走開時鎖定 Mac，也可順便暫停 Spotify／Apple Music（AGPL-3.0）。
 - **[SpatialPods](https://github.com/domainus/decky-spatial-pods)** — SteamOS（Steam Deck、Bazzite）的 Decky Loader 外掛：PipeWire 7.1 雙耳環繞音效，頭追模式以 L2CAP `0x1001` 讀取的 AirPods IMU 四元數即時旋轉虛擬喇叭（可獨立運作、接 OpenTrack UDP，或搭配 MagicPodsCore 修補）（GPL-3.0）。
+- **[OpenPocketCine](https://github.com/erik-sutton95/OpenPocketCine)** — DJI Osmo Pocket 相機的開源 iOS／Android 外接監看 App；iPhone 版可用 AirPods 頭部追蹤控制雲台（Head Lock：先校正共同的正前方，再以 Core Motion 讓水平／俯仰跟著頭轉，過舊的感測資料會被丟棄），仍屬實驗功能、僅限 iOS（Apache-2.0）。
 
 ---
 
