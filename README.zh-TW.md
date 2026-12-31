@@ -77,6 +77,7 @@
 - **[Podlink](https://github.com/nikosszzz/podlink)** — 直接透過藍牙 L2CAP／AACP 控制 AirPods 的 Android Companion，採 Material 3 Expressive 介面：即時左右耳與充電盒電量、Pixel 風格通知與 Android 17 即時動態晶片、在 App／快速設定方塊／小工具切換降噪（含自適應強度）、自訂按壓動作、摘下自動暫停（GPL-3.0）。
 - **[Apods](https://github.com/miztaadam/apods)** — 獨立撰寫（clean-room）、免 root 的 AirPods Pro 3 Android Companion，直接使用 iPhone 的藍牙協定：噪音控制模式、入耳偵測、左右耳與充電盒電量、耳柄控制、3 段 EQ 與耳機調節，並針對 ColorOS 與 One UI 積極清除背景程序做了強化；需 Android 15 以上，提供 APK 發行版（MIT）。
 - **[AirPords](https://github.com/yinvoke/airpords)** — 免 root 的 Android Companion，以自行實作的 AAP 用戶端走 L2CAP（`0x1001`），提供中英文介面：通知列顯示電量與降噪模式、桌面小工具、連線彈窗、等化器（opcode `0x63` 由該專案自行解析）、通話手勢設定、播放聲音尋找耳機、韌體組建編號解碼；完整控制需 Android 17，目前僅以小米 14（HyperOS 4）搭配 AirPods 5 實測（GPL-3.0，附署名條款）。
+- **[Podstem](https://github.com/Harshit-sehgal/Podstem)** — LibrePods（`android/rewrite`）的測試版分支（Kotlin／Compose），新增即時聆聽、用於即時聆聽與錄音機的語音隔離、附睡眠定時器的背景音、最長一個月的 AirPods Pro 3 心率圖表，以及耳機遺落提醒；需 Android 13 以上，README 附各手機與 Android 版本可用功能對照表；不要求網路權限，目前僅以 Galaxy S23（Android 17）搭配 AirPods Pro 3 實測（GPL-3.0）。
 
 ### 桌面（Windows／Linux／macOS）
 
